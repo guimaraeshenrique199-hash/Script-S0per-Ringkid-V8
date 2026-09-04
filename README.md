@@ -1,1 +1,0 @@
-# Script-S0per-Ringkid-V8
