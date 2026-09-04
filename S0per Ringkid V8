@@ -399,7 +399,7 @@ local content, isReady = Players:GetUserThumbnailAsync(userId, thumbType, thumbS
 
 StarterGui:SetCore("SendNotification", {
     Title = "Script S0per Ringkid V8",
-    Text =👾by henrique👾",
+    Text = "👾by henrique👾",
     Icon = content,
     Duration = 5
 })
